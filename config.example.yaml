@@ -1,0 +1,24 @@
+# Example configuration for anonymous-signup-cooldown
+# -------------------------------------------------
+# This file is only a template. Never commit real identifiers,
+# credentials, or private network details to version control.
+
+# Number of hours the service blocks a signup after detecting an
+# anonymous / proxy connection.
+cooldown_hours: 24
+
+# Did the user already verify the email address?
+email_verified: true
+
+# Has the provisioning step finished?  Set to true only when the
+# account is fully usable.
+provisioning_complete: false
+
+# Does an early retry reset the cooldown timer?
+#   unknown – we do not know; warn the user.
+#   yes     – early retry definitely restarts the timer.
+#   no      – early retry is safe.
+retry_resets_cooldown: unknown
+
+# The CLI takes flags; this file only documents the shape. Copy it to
+# config.yaml for local notes (gitignored) and never put real values in git.
